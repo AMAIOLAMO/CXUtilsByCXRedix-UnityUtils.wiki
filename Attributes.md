@@ -32,7 +32,7 @@
  ```
 
  + ### LabelAttribute
- + override / set the target field's label to another label.
+ + override / sets the target field's label to another label.
  
  ```csharp
  [Label(string label)]
