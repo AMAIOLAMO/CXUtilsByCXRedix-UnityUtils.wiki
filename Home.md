@@ -5,9 +5,9 @@
 ---
 
 ## ***Wiki***:
- + [***Attributes***](#attributes)
- + [***Generics***](#generics)
- + [***Helper Components***](#helper-components)
+ + [***Attributes***](https://github.com/AMAIOLAMO/CXUtilsByCXRedix-UnityUtils/wiki/Attributes)
+ + [***Generics***](https://github.com/AMAIOLAMO/CXUtilsByCXRedix-UnityUtils/wiki/Generics)
+ + [***Helper Components***](https://github.com/AMAIOLAMO/CXUtilsByCXRedix-UnityUtils/wiki/Helper-Components)
  + [***Helper Utils***](#helper-utils)
  + [***Managers***](#managers)
  + [***Path Finding***](#path-finding)
