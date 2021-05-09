@@ -14,7 +14,7 @@
 
  ```csharp
  // sets the background color into white (#FFFFFF) and also tells it to set to this field only
- [BackgroundColor("FFFFFF", true)]
+ [BackgroundColor("#FFFFFF", true)]
  [SerializeField] private float dummyValue;
  ```
 
@@ -27,7 +27,7 @@
 
  ```csharp
  // sets the foreground color into green (#00FF00) and also tells it to set to this field only
- [ForeColor("00FF00", true)]
+ [ForeColor("#00FF00", true)]
  [SerializeField] private float dummyValue;
  ```
 
